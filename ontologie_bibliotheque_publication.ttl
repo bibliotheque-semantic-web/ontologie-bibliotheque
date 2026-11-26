@@ -1,12 +1,12 @@
-@prefix : <http://www.semanticweb.org/bibliotheque/ontologie#> .
+@prefix : <https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@base <http://www.semanticweb.org/bibliotheque/ontologie#> .
+@base <https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#> .
 
-<http://www.semanticweb.org/bibliotheque/ontologie> rdf:type owl:Ontology ;
+<https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology> rdf:type owl:Ontology ;
                                                      rdfs:comment "Formalisation OWL fondée sur le rapport fourni : classes, propriétés, contraintes et individus."@fr ;
                                                      rdfs:label "Ontologie de gestion d'une bibliothèque"@fr .
 
@@ -14,122 +14,122 @@
 #    Object Properties
 #################################################################
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#aPourAuteur
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#aPourAuteur
 :aPourAuteur rdf:type owl:ObjectProperty ;
              owl:inverseOf :estAuteurDe ;
              rdfs:domain :Livre ;
              rdfs:range :Auteur .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#aPourCategorie
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#aPourCategorie
 :aPourCategorie rdf:type owl:ObjectProperty ;
                 owl:inverseOf :classeLivre ;
                 rdfs:domain :Livre ;
                 rdfs:range :Categorie .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#appartientBibliotheque
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#appartientBibliotheque
 :appartientBibliotheque rdf:type owl:ObjectProperty ;
                         owl:inverseOf :possedeRessource ;
                         rdfs:domain :Exemplaire ;
                         rdfs:range :Bibliotheque .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#classeLivre
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#classeLivre
 :classeLivre rdf:type owl:ObjectProperty .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#concerneExemplaire
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#concerneExemplaire
 :concerneExemplaire rdf:type owl:ObjectProperty ;
                     owl:inverseOf :estConcerneParEmprunt ;
                     rdfs:domain :Emprunt ;
                     rdfs:range :Exemplaire .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#effectueEmprunt
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#effectueEmprunt
 :effectueEmprunt rdf:type owl:ObjectProperty ;
                  owl:inverseOf :empruntEffectuePar ;
                  rdfs:domain :Lecteur ;
                  rdfs:range :Emprunt .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#effectueReservation
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#effectueReservation
 :effectueReservation rdf:type owl:ObjectProperty ;
                      owl:inverseOf :reservationEffectueePar ;
                      rdfs:domain :Lecteur ;
                      rdfs:range :Reservation .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#emploieBibliothecaire
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#emploieBibliothecaire
 :emploieBibliothecaire rdf:type owl:ObjectProperty ;
                        owl:inverseOf :travailleDans .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#empruntEffectuePar
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#empruntEffectuePar
 :empruntEffectuePar rdf:type owl:ObjectProperty .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#empruntGerePar
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#empruntGerePar
 :empruntGerePar rdf:type owl:ObjectProperty ;
                 owl:inverseOf :gereEmprunt .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#estAuteurDe
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#estAuteurDe
 :estAuteurDe rdf:type owl:ObjectProperty .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#estConcerneParEmprunt
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#estConcerneParEmprunt
 :estConcerneParEmprunt rdf:type owl:ObjectProperty .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#estExemplaireDe
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#estExemplaireDe
 :estExemplaireDe rdf:type owl:ObjectProperty ;
                  owl:inverseOf :possedeExemplaire .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#estReservePar
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#estReservePar
 :estReservePar rdf:type owl:ObjectProperty ;
                owl:inverseOf :reserveLivre .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#gereEmprunt
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#gereEmprunt
 :gereEmprunt rdf:type owl:ObjectProperty ;
              rdfs:domain :Bibliothecaire ;
              rdfs:range :Emprunt .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#possedeExemplaire
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#possedeExemplaire
 :possedeExemplaire rdf:type owl:ObjectProperty ;
                    rdfs:domain :Livre ;
                    rdfs:range :Exemplaire .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#possedeRessource
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#possedeRessource
 :possedeRessource rdf:type owl:ObjectProperty .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#publie
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#publie
 :publie rdf:type owl:ObjectProperty ;
         owl:inverseOf :publiePar .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#publiePar
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#publiePar
 :publiePar rdf:type owl:ObjectProperty ;
            rdfs:domain :Livre ;
            rdfs:range :Editeur .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#reservationEffectueePar
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#reservationEffectueePar
 :reservationEffectueePar rdf:type owl:ObjectProperty .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#reserveLivre
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#reserveLivre
 :reserveLivre rdf:type owl:ObjectProperty ;
               rdfs:domain :Reservation ;
               rdfs:range :Livre .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#travailleDans
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#travailleDans
 :travailleDans rdf:type owl:ObjectProperty ;
                rdfs:domain :Bibliothecaire ;
                rdfs:range :Bibliotheque .
@@ -139,122 +139,122 @@
 #    Data properties
 #################################################################
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#anneePublication
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#anneePublication
 :anneePublication rdf:type owl:DatatypeProperty ;
                   rdfs:domain :Livre ;
                   rdfs:range xsd:integer .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#cote
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#cote
 :cote rdf:type owl:DatatypeProperty ,
                owl:FunctionalProperty ;
       rdfs:domain :Exemplaire ;
       rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#dateEmprunt
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#dateEmprunt
 :dateEmprunt rdf:type owl:DatatypeProperty ;
              rdfs:domain :Emprunt ;
              rdfs:range xsd:dateTime .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#dateReservation
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#dateReservation
 :dateReservation rdf:type owl:DatatypeProperty ;
                  rdfs:domain :Reservation ;
                  rdfs:range xsd:dateTime .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#dateRetourEffective
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#dateRetourEffective
 :dateRetourEffective rdf:type owl:DatatypeProperty ;
                      rdfs:domain :Emprunt ;
                      rdfs:range xsd:dateTime .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#dateRetourPrevue
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#dateRetourPrevue
 :dateRetourPrevue rdf:type owl:DatatypeProperty ;
                   rdfs:domain :Emprunt ;
                   rdfs:range xsd:dateTime .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#email
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#email
 :email rdf:type owl:DatatypeProperty ;
        rdfs:domain :Personne ;
        rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#etatExemplaire
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#etatExemplaire
 :etatExemplaire rdf:type owl:DatatypeProperty ;
                 rdfs:domain :Exemplaire ;
                 rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#isbn
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#isbn
 :isbn rdf:type owl:DatatypeProperty ,
                owl:FunctionalProperty ;
       rdfs:domain :Livre ;
       rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#langue
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#langue
 :langue rdf:type owl:DatatypeProperty ;
         rdfs:domain :Livre ;
         rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#nom
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#nom
 :nom rdf:type owl:DatatypeProperty ,
               owl:FunctionalProperty ;
      rdfs:domain :Personne ;
      rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#nomBibliotheque
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#nomBibliotheque
 :nomBibliotheque rdf:type owl:DatatypeProperty ,
                           owl:FunctionalProperty ;
                  rdfs:domain :Bibliotheque ;
                  rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#nomCategorie
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#nomCategorie
 :nomCategorie rdf:type owl:DatatypeProperty ,
                        owl:FunctionalProperty ;
               rdfs:domain :Categorie ;
               rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#nomEditeur
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#nomEditeur
 :nomEditeur rdf:type owl:DatatypeProperty ;
             rdfs:domain :Editeur ;
             rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#numeroLecteur
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#numeroLecteur
 :numeroLecteur rdf:type owl:DatatypeProperty ,
                         owl:FunctionalProperty ;
                rdfs:domain :Lecteur ;
                rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#prenom
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#prenom
 :prenom rdf:type owl:DatatypeProperty ,
                  owl:FunctionalProperty ;
         rdfs:domain :Personne ;
         rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#statutEmprunt
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#statutEmprunt
 :statutEmprunt rdf:type owl:DatatypeProperty ;
                rdfs:domain :Emprunt ;
                rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#statutReservation
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#statutReservation
 :statutReservation rdf:type owl:DatatypeProperty ;
                    rdfs:domain :Reservation ;
                    rdfs:range xsd:string .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#titre
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#titre
 :titre rdf:type owl:DatatypeProperty ;
        rdfs:domain :Livre ;
        rdfs:range xsd:string .
@@ -264,7 +264,7 @@
 #    Classes
 #################################################################
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Auteur
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Auteur
 :Auteur rdf:type owl:Class ;
         rdfs:subClassOf :Personne ,
                         [ owl:intersectionOf ( :Personne
@@ -278,7 +278,7 @@
         owl:disjointWith :Bibliothecaire .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Bibliothecaire
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Bibliothecaire
 :Bibliothecaire rdf:type owl:Class ;
                 rdfs:subClassOf :Personne ,
                                 [ owl:intersectionOf ( :Personne
@@ -305,7 +305,7 @@
                                 ] .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Bibliotheque
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Bibliotheque
 :Bibliotheque rdf:type owl:Class ;
               rdfs:subClassOf [ owl:intersectionOf ( owl:Thing
                                                      [ rdf:type owl:Restriction ;
@@ -317,15 +317,15 @@
                               ] .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Categorie
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Categorie
 :Categorie rdf:type owl:Class .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Editeur
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Editeur
 :Editeur rdf:type owl:Class .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Emprunt
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Emprunt
 :Emprunt rdf:type owl:Class ;
          rdfs:subClassOf :Operation ,
                          [ owl:intersectionOf ( :Operation
@@ -345,7 +345,7 @@
          owl:disjointWith :Reservation .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Exemplaire
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Exemplaire
 :Exemplaire rdf:type owl:Class ;
             rdfs:subClassOf [ owl:intersectionOf ( owl:Thing
                                                    [ rdf:type owl:Restriction ;
@@ -366,7 +366,7 @@
                             ] .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Lecteur
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Lecteur
 :Lecteur rdf:type owl:Class ;
          rdfs:subClassOf :Personne ,
                          [ owl:intersectionOf ( :Personne
@@ -393,7 +393,7 @@
                          ] .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Livre
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Livre
 :Livre rdf:type owl:Class ;
        rdfs:subClassOf :RessourceDocumentaire ,
                        [ owl:intersectionOf ( :RessourceDocumentaire
@@ -438,15 +438,15 @@
                        ] .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Operation
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Operation
 :Operation rdf:type owl:Class .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Personne
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Personne
 :Personne rdf:type owl:Class .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#Reservation
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#Reservation
 :Reservation rdf:type owl:Class ;
              rdfs:subClassOf :Operation ,
                              [ owl:intersectionOf ( :Operation
@@ -465,7 +465,7 @@
                              ] .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#RessourceDocumentaire
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#RessourceDocumentaire
 :RessourceDocumentaire rdf:type owl:Class .
 
 
@@ -473,7 +473,7 @@
 #    Individuals
 #################################################################
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#auteur_antoine
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#auteur_antoine
 :auteur_antoine rdf:type owl:NamedIndividual ,
                          :Auteur ,
                          :Personne ;
@@ -484,7 +484,7 @@
 
 ###  https://www.wikidata.org/entity/Q2908
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#bibliothecaire_samir
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#bibliothecaire_samir
 :bibliothecaire_samir rdf:type owl:NamedIndividual ,
                                :Bibliothecaire ,
                                :Personne ;
@@ -494,25 +494,25 @@
                       :prenom "Samir" .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#bibliotheque_centrale
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#bibliotheque_centrale
 :bibliotheque_centrale rdf:type owl:NamedIndividual ,
                                 :Bibliotheque ;
                        :nomBibliotheque "Bibliothèque centrale" .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#categorie_litterature
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#categorie_litterature
 :categorie_litterature rdf:type owl:NamedIndividual ,
                                 :Categorie ;
                        :nomCategorie "Littérature" .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#editeur_gallimard
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#editeur_gallimard
 :editeur_gallimard rdf:type owl:NamedIndividual ,
                             :Editeur ;
                    :nomEditeur "Gallimard" .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#emprunt_001
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#emprunt_001
 :emprunt_001 rdf:type owl:NamedIndividual ,
                       :Emprunt ,
                       :Operation ;
@@ -521,7 +521,7 @@
              :dateRetourPrevue "2026-11-15T00:00:00"^^xsd:dateTime .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#exemplaire_001
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#exemplaire_001
 :exemplaire_001 rdf:type owl:NamedIndividual ,
                          :Exemplaire ;
                 :appartientBibliotheque :bibliotheque_centrale ;
@@ -529,7 +529,7 @@
                 :etatExemplaire "Bon état" .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#lecteur_amina
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#lecteur_amina
 :lecteur_amina rdf:type owl:NamedIndividual ,
                         :Lecteur ,
                         :Personne ;
@@ -540,13 +540,13 @@
                :prenom "Amina" .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#lecteur_lila
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#lecteur_lila
 :lecteur_lila rdf:type owl:NamedIndividual ,
                        :Lecteur ,
                        :Personne .
 
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#livre_petit_prince
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#livre_petit_prince
 :livre_petit_prince rdf:type owl:NamedIndividual ,
                              :Livre ,
                              :RessourceDocumentaire ;
@@ -563,7 +563,7 @@
 
 ###  https://www.wikidata.org/entity/Q25338
 
-###  http://www.semanticweb.org/bibliotheque/ontologie#reservation_001
+###  https://bibliotheque-semantic-web.github.io/ontologie-bibliotheque/ontology#reservation_001
 :reservation_001 rdf:type owl:NamedIndividual ,
                           :Operation ,
                           :Reservation ;
